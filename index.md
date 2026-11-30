@@ -8,13 +8,14 @@ title: "Home"
 
 Before that, I obtained my bachelor's degree from the University of British Columbia, majoring in math and CS.
 
-My research interest lies broadly in optimization and AI. Feel free to reach out via:
+<!-- My research interest lies broadly in optimization and AI. Feel free to reach out via: -->
 
 <!-- <p></p>
 <p>Happy to chat about research ideas, feel free to contact via: </p>
 <p></p>
 <p></p> -->
 
+<br>
 <p>
   <a href="mailto:zfzhao@stanford.edu"><i class="fas fa-envelope fa-lg"></i></a> &nbsp;
   <a href="https://scholar.google.com/citations?user=LOA6X1EAAAAJ"><i class="fas fa-graduation-cap fa-lg"></i></a> &nbsp;
