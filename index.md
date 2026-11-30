@@ -15,7 +15,7 @@ Before that, I obtained my bachelor's degree from the University of British Colu
 <p></p>
 <p></p> -->
 
-<br>
+<!-- <br>
 <p>
   <a href="mailto:zfzhao@stanford.edu"><i class="fas fa-envelope fa-lg"></i></a> &nbsp;
   <a href="https://scholar.google.com/citations?user=LOA6X1EAAAAJ"><i class="fas fa-graduation-cap fa-lg"></i></a> &nbsp;
@@ -24,7 +24,7 @@ Before that, I obtained my bachelor's degree from the University of British Colu
   <!-- <a href="javascript:void(0)" onclick="document.getElementById('wechat-qr').style.display=document.getElementById('wechat-qr').style.display==='block'?'none':'block'"><i class="fab fa-weixin fa-lg"></i></a>
   <br>
   <img id="wechat-qr" src="assets/img/IMG_3406.jpg" style="display:none; width:200px; border:1px solid #ccc; border-radius:8px; margin-top:8px;" /> -->
-</p>
+</p> -->
 
 <!-- <p style="text-align:center"> -->
 <!-- <a href="mailto:zfzhao@stanford.edu"><img src="assets/img/email.jpg" height="25" width="28" /></a> 
