@@ -3,17 +3,18 @@ layout: home
 title: "Home"
 ---
 <br>
-Hi there, I am Fangzhao. I am a PhD student in the Department of Electrical Engineering at Stanford University advised by <a href="https://stanford.edu/~pilanci/">Mert Pilanci</a> and <a href="https://web.stanford.edu/~boyd/">Stephen Boyd</a>. Prior to joining Stanford, I obtained my bachelor's degree from the University of British Columbia, majoring in math and computer science. My research interest lies broadly in optimization and AI topics.
+<p>I am Fangzhao. I am a postdoc working with <a href="https://www.azaliamirhoseini.com/">Azalia Mirhoseini</a> and <a href="https://cs.stanford.edu/~pliang/">Percy Liang</a> at Stanford CS.</p>
+
+<p>Before this, I obtained my PhD from Stanford EE advised by <a href="https://stanford.edu/~pilanci/">Mert Pilanci</a> and <a href="https://web.stanford.edu/~boyd/">Stephen Boyd</a>.</p>
+
+Before that, I obtained my bachelor's degree from the University of British Columbia, majoring in math and CS.
+
+My research interest lies broadly in optimization and AI. Feel free to reach out via:
 
 <!-- <p></p>
-<p>I'm currently part-time at Bytedance Seed (pretraining infra group). </p>
-<p></p>
-<p></p> -->
-
-<p></p>
 <p>Happy to chat about research ideas, feel free to contact via: </p>
 <p></p>
-<p></p>
+<p></p> -->
 
 <p>
   <a href="mailto:zfzhao@stanford.edu"><i class="fas fa-envelope fa-lg"></i></a> &nbsp;
