@@ -2,7 +2,6 @@
 layout: home
 title: "Home"
 ---
-<br>
 <p>I am Fangzhao. I am a postdoc working with <a href="https://www.azaliamirhoseini.com/">Azalia Mirhoseini</a> and <a href="https://cs.stanford.edu/~pliang/">Percy Liang</a> at Stanford CS.</p>
 
 <p>Before this, I obtained my PhD from Stanford EE advised by <a href="https://stanford.edu/~pilanci/">Mert Pilanci</a> and <a href="https://web.stanford.edu/~boyd/">Stephen Boyd</a>.</p>
